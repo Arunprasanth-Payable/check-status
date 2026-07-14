@@ -46,8 +46,8 @@ https://your-api.com/webhook?uid=abc123xyz&statusIndicator=XYZ789
 **Endpoints:**
 - **Production:** `https://ipgpayment.payable.lk/ipg/pro/check-status`
 - **Sandbox:** `https://sandboxipgpayment.payable.lk/ipg/sandbox/check-status`
-- **QA:** `https://payable-ipg-dev.web.app/ipg/qa/check-status`
-- **Dev:** `https://payable-ipg-qa.web.app/ipg/dev/check-status`
+- **QA:** `https://payable-ipg-qa.web.app/ipg/qa/check-status`
+- **Dev:** `https://payable-ipg-dev.web.app/ipg/dev/check-status`
 
 **Request:** `POST` with JSON body:
 ```json
